@@ -1,0 +1,44 @@
+STAGE 1: Quick screening (20 stocks)...
+====================================================================================================
+Screening 20 candidates...
+
+  Processed 20/20...
+
+Found 2 candidates passing initial screen
+Selected top 2 by Sortino ratio
+
+STAGE 2: Scoring portfolio fit...
+====================================================================================================
+Scored 1 candidates
+
+STAGE 3: Generating recommendations...
+====================================================================================================
+
+====================================================================================================
+TOP PORTFOLIO CANDIDATES - WEEKLY RECOMMENDATIONS
+====================================================================================================
+
+CURRENT PORTFOLIO:
+----------------------------------------------------------------------------------------------------
+Sortino: 1.74
+Diversification: 0.150
+Positions: 9
+
+1. REPLACE: GOOGL
+   🔴 Priority: HIGH | Fit Score: 61.7/100
+
+   Replace: H → GOOGL
+   Why: Replace low Sortino (0.8) with high Sortino (14.6)
+
+   Candidate Metrics:
+     • Sortino: 14.63
+     • 30-day return: 9.6%
+
+   Expected Impact:
+     • Portfolio Sortino: 1.74 → 2.38 (+0.64)
+
+   Action: SELL H, BUY $735 GOOGL (2.87 shares)
+
+----------------------------------------------------------------------------------------------------
+
+====================================================================================================

@@ -1,0 +1,85 @@
+{
+  "symbol": "BN",
+  "current_price": 45.1,
+  "metrics": {
+    "period_return": -0.32272590813569507,
+    "period_return_pct": -32.27259081356951,
+    "volatility": 1.0679727406872128,
+    "sortino": -1.7952238460627055,
+    "max_drawdown": -0.4083596865117557,
+    "returns": [
+      -0.006454518162714001,
+      0.012992899229490852,
+      0.026994780014914278,
+      -0.015393552134766226,
+      0.023893805309734582,
+      0.004897723998847643,
+      -0.005877293577981806,
+      0.020187454938716737,
+      0.014982332155477064,
+      0.012811586130065474,
+      -0.015949401897428994,
+      -0.026407712728796794,
+      -0.01750861079219307,
+      -0.0005842827928716338,
+      0.010523238819058738,
+      -0.008099508244142352,
+      -0.01020705745115198,
+      0.004124926340601078,
+      0.008069248826291038,
+      -0.009168971037694594,
+      -0.005581668625146819,
+      0.005022156573116741,
+      -0.008083480305702695,
+      -0.36242406282412204,
+      0.04113409249360902,
+      0.01205357142857157,
+      -0.0006616674018526937,
+      -0.028470536305451315,
+      0.00999545661063148,
+      0.014844804318488452
+    ],
+    "data_points": 30
+  },
+  "fit_analysis": {
+    "fit_score": -98.89647157771441,
+    "sortino_component": -101.3625642478983,
+    "diversification_component": 19.5,
+    "growth_component": -17.033907329816106,
+    "replacement_component": 0,
+    "estimated_correlation": 0.35,
+    "weakest_position": "GOOGL",
+    "can_replace_weakest": false
+  },
+  "sizing": {
+    "action": "ADD",
+    "dollar_amount": 300.61226117999996,
+    "shares": 6.665460336585364,
+    "percent_of_portfolio": 2.0999999999999996,
+    "reasoning": "High volatility - conservative sizing (reduced for low Sortino)",
+    "replace_symbol": null
+  },
+  "impact": {
+    "projected_sortino": 1.673200223166395,
+    "sortino_change": -0.074399290555476,
+    "projected_diversification": 0.4761131349818189,
+    "diversification_change": 0.02,
+    "estimated_correlation": 0.35
+  },
+  "risk": {
+    "risk_level": "HIGH",
+    "stop_loss_pct": 15.0,
+    "stop_loss_price": 38.335,
+    "correlation_risk": "LOW - Good diversification potential",
+    "warnings": [
+      "High volatility (107%) requires tight monitoring"
+    ]
+  },
+  "recommendation": {
+    "action": "PASS",
+    "priority": "NONE",
+    "summary": "BN is not a good fit for your portfolio at this time. Low fit score and/or poor risk-adjusted returns.",
+    "fit_score": -98.89647157771441,
+    "confidence": "LOW"
+  }
+}

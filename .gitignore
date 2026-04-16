@@ -1,0 +1,9 @@
+node_modules/
+dist/
+output/
+__pycache__/
+*.pyc
+.DS_Store
+.libretto/sessions/
+.libretto/profiles/
+price_cache.json

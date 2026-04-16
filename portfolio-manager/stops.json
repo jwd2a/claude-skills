@@ -1,0 +1,191 @@
+{
+  "AZO": {
+    "peak_price": 3993.0,
+    "peak_date": "2025-10-20T13:39:45.923688",
+    "current_price": 3993.0,
+    "stop_pct": 10.0,
+    "stop_price": 3593.7000000000003,
+    "distance_to_stop_pct": 10.0,
+    "distance_to_stop_dollar": 399.2999999999997,
+    "volatility_metrics": {
+      "annualized_volatility": 0.28,
+      "daily_volatility": 0.017638342073763937,
+      "atr": 0.0,
+      "atr_pct": 0.0,
+      "recommended_stop_pct": 10.0,
+      "volatility_category": "Medium Volatility",
+      "data_points": 0,
+      "note": "Using default estimates"
+    },
+    "last_updated": "2025-10-20T13:40:40.673167",
+    "status": "active"
+  },
+  "BELFA": {
+    "peak_price": 123.81,
+    "peak_date": "2025-10-20T13:39:46.281363",
+    "current_price": 123.81,
+    "stop_pct": 13.0,
+    "stop_price": 107.71470000000001,
+    "distance_to_stop_pct": 13.0,
+    "distance_to_stop_dollar": 16.095299999999995,
+    "volatility_metrics": {
+      "annualized_volatility": 0.5,
+      "daily_volatility": 0.0314970394174356,
+      "atr": 0.0,
+      "atr_pct": 0.0,
+      "recommended_stop_pct": 13.0,
+      "volatility_category": "High Volatility",
+      "data_points": 0,
+      "note": "Using default estimates"
+    },
+    "last_updated": "2025-10-20T13:40:40.996221",
+    "status": "active"
+  },
+  "NVDA": {
+    "peak_price": 184.07,
+    "peak_date": "2025-10-20T13:39:46.660148",
+    "current_price": 184.07,
+    "stop_pct": 12.0,
+    "stop_price": 161.9816,
+    "distance_to_stop_pct": 12.0,
+    "distance_to_stop_dollar": 22.088400000000007,
+    "volatility_metrics": {
+      "annualized_volatility": 0.45,
+      "daily_volatility": 0.028347335475692043,
+      "atr": 0.0,
+      "atr_pct": 0.0,
+      "recommended_stop_pct": 12.0,
+      "volatility_category": "Medium-High Volatility",
+      "data_points": 0,
+      "note": "Using default estimates"
+    },
+    "last_updated": "2025-10-20T13:40:41.302812",
+    "status": "active"
+  },
+  "SPY": {
+    "peak_price": 671.275,
+    "peak_date": "2025-10-20T13:39:47.313417",
+    "current_price": 671.275,
+    "stop_pct": 8.0,
+    "stop_price": 617.573,
+    "distance_to_stop_pct": 8.0,
+    "distance_to_stop_dollar": 53.702,
+    "volatility_metrics": {
+      "annualized_volatility": 0.18,
+      "daily_volatility": 0.011338934190276815,
+      "atr": 0.0,
+      "atr_pct": 0.0,
+      "recommended_stop_pct": 8.0,
+      "volatility_category": "Low Volatility",
+      "data_points": 0,
+      "note": "Using default estimates"
+    },
+    "last_updated": "2025-10-20T13:40:41.602052",
+    "status": "active"
+  },
+  "AAPL": {
+    "peak_price": 263.885,
+    "peak_date": "2025-10-20T13:39:47.675842",
+    "current_price": 263.885,
+    "stop_pct": 10.0,
+    "stop_price": 237.4965,
+    "distance_to_stop_pct": 10.0,
+    "distance_to_stop_dollar": 26.388499999999993,
+    "volatility_metrics": {
+      "annualized_volatility": 0.25,
+      "daily_volatility": 0.0157485197087178,
+      "atr": 0.0,
+      "atr_pct": 0.0,
+      "recommended_stop_pct": 10.0,
+      "volatility_category": "Medium Volatility",
+      "data_points": 0,
+      "note": "Using default estimates"
+    },
+    "last_updated": "2025-10-20T13:40:41.915531",
+    "status": "active"
+  },
+  "MSFT": {
+    "peak_price": 516.745,
+    "peak_date": "2025-10-20T13:39:48.008265",
+    "current_price": 516.745,
+    "stop_pct": 9.0,
+    "stop_price": 470.23795,
+    "distance_to_stop_pct": 9.0,
+    "distance_to_stop_dollar": 46.50704999999999,
+    "volatility_metrics": {
+      "annualized_volatility": 0.23,
+      "daily_volatility": 0.014488638132020377,
+      "atr": 0.0,
+      "atr_pct": 0.0,
+      "recommended_stop_pct": 9.0,
+      "volatility_category": "Medium Volatility",
+      "data_points": 0,
+      "note": "Using default estimates"
+    },
+    "last_updated": "2025-10-20T13:40:42.241115",
+    "status": "active"
+  },
+  "H": {
+    "peak_price": 147.095,
+    "peak_date": "2025-10-20T13:39:48.443483",
+    "current_price": 147.095,
+    "stop_pct": 11.0,
+    "stop_price": 130.91455,
+    "distance_to_stop_pct": 11.0,
+    "distance_to_stop_dollar": 16.180450000000008,
+    "volatility_metrics": {
+      "annualized_volatility": 0.35,
+      "daily_volatility": 0.02204792759220492,
+      "atr": 0.0,
+      "atr_pct": 0.0,
+      "recommended_stop_pct": 11.0,
+      "volatility_category": "Medium-High Volatility",
+      "data_points": 0,
+      "note": "Using default estimates"
+    },
+    "last_updated": "2025-10-20T13:40:42.563049",
+    "status": "active"
+  },
+  "RBLX": {
+    "peak_price": 133.925,
+    "peak_date": "2025-10-20T13:39:48.849014",
+    "current_price": 133.925,
+    "stop_pct": 15.0,
+    "stop_price": 113.83625,
+    "distance_to_stop_pct": 15.0,
+    "distance_to_stop_dollar": 20.088750000000005,
+    "volatility_metrics": {
+      "annualized_volatility": 0.6,
+      "daily_volatility": 0.03779644730092272,
+      "atr": 0.0,
+      "atr_pct": 0.0,
+      "recommended_stop_pct": 15.0,
+      "volatility_category": "High Volatility",
+      "data_points": 0,
+      "note": "Using default estimates"
+    },
+    "last_updated": "2025-10-20T13:40:42.873856",
+    "status": "active"
+  },
+  "WMT": {
+    "peak_price": 106.84,
+    "peak_date": "2025-10-20T13:39:49.266932",
+    "current_price": 106.84,
+    "stop_pct": 8.0,
+    "stop_price": 98.29280000000001,
+    "distance_to_stop_pct": 8.0,
+    "distance_to_stop_dollar": 8.54719999999999,
+    "volatility_metrics": {
+      "annualized_volatility": 0.2,
+      "daily_volatility": 0.01259881576697424,
+      "atr": 0.0,
+      "atr_pct": 0.0,
+      "recommended_stop_pct": 8.0,
+      "volatility_category": "Low Volatility",
+      "data_points": 0,
+      "note": "Using default estimates"
+    },
+    "last_updated": "2025-10-20T13:40:43.193110",
+    "status": "active"
+  }
+}

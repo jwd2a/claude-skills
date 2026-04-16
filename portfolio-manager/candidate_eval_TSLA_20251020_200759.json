@@ -1,0 +1,5 @@
+{
+  "symbol": "TSLA",
+  "error": "Unable to fetch historical data",
+  "recommendation": "SKIP - Insufficient data"
+}

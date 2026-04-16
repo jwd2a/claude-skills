@@ -1,0 +1,95 @@
+{
+  "assets": {
+    "AZO": {
+      "symbol": "AZO",
+      "quantity": 1.151,
+      "purchase_price": 2051.58,
+      "asset_type": "stock",
+      "purchase_date": "2025-10-20",
+      "current_price": 3993.0,
+      "added_date": "2025-10-20T13:03:47.165577",
+      "last_updated": "2025-10-20T13:04:18.254158"
+    },
+    "BELFA": {
+      "symbol": "BELFA",
+      "quantity": 23.98,
+      "purchase_price": 46.25,
+      "asset_type": "stock",
+      "purchase_date": "2025-10-20",
+      "current_price": 123.81,
+      "added_date": "2025-10-20T13:03:47.165963",
+      "last_updated": "2025-10-20T13:04:18.453846"
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "quantity": 11.691,
+      "purchase_price": 99.85,
+      "asset_type": "stock",
+      "purchase_date": "2025-10-20",
+      "current_price": 184.07,
+      "added_date": "2025-10-20T13:03:47.166110",
+      "last_updated": "2025-10-20T13:04:18.599300"
+    },
+    "SPY": {
+      "symbol": "SPY",
+      "quantity": 2.0,
+      "purchase_price": 410.92,
+      "asset_type": "etf",
+      "purchase_date": "2025-10-20",
+      "current_price": 671.275,
+      "added_date": "2025-10-20T13:03:47.166281",
+      "last_updated": "2025-10-20T13:04:18.751215"
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "quantity": 5.054,
+      "purchase_price": 175.37,
+      "asset_type": "stock",
+      "purchase_date": "2025-10-20",
+      "current_price": 263.885,
+      "added_date": "2025-10-20T13:03:47.166477",
+      "last_updated": "2025-10-20T13:04:19.278285"
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "quantity": 2.0,
+      "purchase_price": 371.0,
+      "asset_type": "stock",
+      "purchase_date": "2025-10-20",
+      "current_price": 516.745,
+      "added_date": "2025-10-20T13:03:47.166638",
+      "last_updated": "2025-10-20T13:04:19.430276"
+    },
+    "RBLX": {
+      "symbol": "RBLX",
+      "quantity": 1.0,
+      "purchase_price": 45.0,
+      "asset_type": "stock",
+      "purchase_date": "2025-10-20",
+      "current_price": 133.925,
+      "added_date": "2025-10-20T13:03:47.166989",
+      "last_updated": "2025-10-20T13:04:19.735242"
+    },
+    "WMT": {
+      "symbol": "WMT",
+      "quantity": 0.183,
+      "purchase_price": 54.04,
+      "asset_type": "stock",
+      "purchase_date": "2025-10-20",
+      "current_price": 106.84,
+      "added_date": "2025-10-20T13:03:47.167192",
+      "last_updated": "2025-10-20T13:04:19.982960"
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "quantity": 2.895,
+      "purchase_price": 253.82,
+      "asset_type": "stock",
+      "purchase_date": "2025-10-21",
+      "current_price": 253.82,
+      "added_date": "2025-10-21T09:00:00",
+      "last_updated": "2025-10-21T09:00:00"
+    }
+  },
+  "last_saved": "2025-10-21T09:33:57.797991"
+}
