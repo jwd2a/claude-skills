@@ -4,6 +4,5 @@ output/
 __pycache__/
 *.pyc
 .DS_Store
-.libretto/sessions/
-.libretto/profiles/
+.libretto/
 price_cache.json
